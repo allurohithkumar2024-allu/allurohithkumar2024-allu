@@ -17,4 +17,7 @@ I'm a self taught web developer passionate about building responsive and user fr
 
 [![](https://visitcount.itsvg.in/api?id=allurohithkumar2024-allu&icon=2&color=1)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+ <!-- Snake Game Repo View -->
+<div align="center">
+<img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+</div>
